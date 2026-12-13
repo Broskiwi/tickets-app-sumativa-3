@@ -1,0 +1,9 @@
+target/
+*.env
+.idea/
+.vscode/
+*.iml
+# Wallet de la Autonomous Database: no se sube al repositorio
+wallet/
+*.sso
+*.p12
